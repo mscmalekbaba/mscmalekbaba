@@ -19,3 +19,7 @@ I enjoy architecting and building full-stack web applications, Retrieval-Augment
 - Video understanding with VLMs: action recognition, temporal grounding, long-video reasoning
 - Robustness with little labelled data: new stations, viewpoints, occlusions
 - Model compression and distillation for real-time deployment
+
+## Interests
+- Cybersecurity
+- Robotics
