@@ -20,5 +20,4 @@ I enjoy architecting and building full-stack web applications, Retrieval-Augment
 - Model compression and distillation for real-time deployment
 
 ## Other Interests
-- Cybersecurity
 - Robotics
