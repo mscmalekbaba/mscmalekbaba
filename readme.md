@@ -1,4 +1,4 @@
-# Hi, I'm Malek Baba 👋
+# Hi, I'm Malek 👋
 
 I'm a Software Engineer based in Germany, with a master's degree in Computer Science from the University of Stuttgart.
 
