@@ -13,8 +13,3 @@ I enjoy architecting and building full-stack web applications, Retrieval-Augment
 
 - **Published:** [PDNet: Exploring Pruning and Distillation for Real-Time Worker Activity Recognition in Industrial Assembly](https://github.com/mscmalekbaba/PDNet), first author, VISAPP 2026 (DOI: 10.5220/0014477200004084). Structured pruning plus knowledge distillation on a 3D-CNN (X3D-M), evaluated on [MECCANO](https://github.com/fpv-iplab/MECCANO) dataset.
 - **In progress:** an exploratory study of open VLMs (Qwen-VL family) on MECCANO, compared with PDNet on accuracy and compute cost. *(https://github.com/mscmalekbaba/VLMs-on-MECCANO)*
-
-### Research interests
-- Video understanding with VLMs: action recognition, temporal grounding, long-video reasoning
-- Robustness with little labelled data: new stations, viewpoints, occlusions
-- Model compression and distillation for real-time deployment
