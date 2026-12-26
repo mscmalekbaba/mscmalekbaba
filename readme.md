@@ -1,6 +1,6 @@
 # Hi, I'm Malek 👋
 
-I'm a Software Engineer based in Germany, with a master's degree in Computer Science from the University of Stuttgart.
+I'm a Software Engineer, with a master's degree in Computer Science from the University of Stuttgart.
 
 Alongside full-stack and agentic systems, I do research on **efficient video understanding for industrial settings**: making models small and fast enough to recognise what people do on real production lines, and now exploring how vision-language models fit in.
 
