@@ -1,3 +1,4 @@
-# Hi, I'm Malek 👋
+#Hi, I'm Malek 👋
+I'm a Software Engineer (M.Sc. in Computer Science, University of Stuttgart) with deep expertise in LLMs, Agentic Systems, and a strong theoretical background in Computer Vision.
 
-I'm a Software Engineer, with a master's degree in Computer Science from the University of Stuttgart.
+Beyond deep AI specialization, I bring broad, full-stack execution—taking ideas from initial concept to deployed, production-ready solutions.
