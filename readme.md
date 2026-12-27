@@ -1,4 +1,6 @@
-#Hi, I'm Malek 👋
-I'm a Software Engineer (M.Sc. in Computer Science, University of Stuttgart) with deep expertise in LLMs, Agentic Systems, and a strong theoretical background in Computer Vision.
+## Hi, I'm Malek 👋
+I'm a Software Engineer building AI products with LLMs, Agentic Systems, and Cloud Infrastructure.
 
-Beyond deep AI specialization, I bring broad, full-stack execution—taking ideas from initial concept to deployed, production-ready solutions.
+I pair deep technical specialization in modern AI with broad, end-to-end engineering skills, taking ideas from initial concept to scalable, cloud-deployed solutions.
+
+Along the way, I've built software across automotive, management consulting, and government tech, working with both fast-moving startups and large enterprises.
